@@ -71,6 +71,31 @@ Vamos apresentar os comandos mais utilizados por técnicos na manutenção de ha
 | `reg` | Editor de Registro via linha de comando | 
 | `tasklist` | Lista processos ativos |
 
+---
+
+# 📘 O que é um arquivo README.md?
+
+## O que é o README.md?
+
+O `README.md` é um arquivo de texto escrito em formato Markdown, geralmente utilizado para documentar projetos. Ele normalmente aparece na raiz de repositórios (como no GitHub) e serve como uma introdução ou manual do projeto.
+
+## Para que ele serve?
+
+O `README.md` serve para:
+
+- Explicar o propósito de um projeto.
+- Ensinar como instalar, configurar e usar o projeto.
+- Listar comandos úteis, requisitos, dependências e autores.
+- Ajudar outros desenvolvedores a entenderem rapidamente o funcionamento do projeto.
+
+## Em quais contextos ele é mais usado?
+
+- **Desenvolvimento de software** (em repositórios do GitHub, GitLab, etc).
+- **Documentação de scripts** (por exemplo: scripts de manutenção em CMD ou PowerShell).
+- **Projetos escolares ou acadêmicos** que envolvem código ou configurações técnicas.
+- **Tutoriais** ou instruções para configurar ambientes e ferramentas.
+
+---
 
 
 
